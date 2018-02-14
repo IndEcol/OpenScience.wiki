@@ -2,6 +2,8 @@ Industrial ecology (IE) research relies upon data describing interactions among 
 
 This IE Open Science Manifesto has been written in an attempt to address these issues, attempting to represent the whole IE community. It represents ground-roots interest in advancing Open Science within the IE community, and is also somewhat of a response to the 'call to action' Forum piece published in the Journal of Industrial Ecology (JIE) in early 2018 [1]. Therefore, this Manifesto lays out a preliminary vision for advancing Open Science within IE research and an agenda to realise more reproducible, transparent, and impactful research. 
 
+If you're interested in Open Science within IE, **join us**!
+
 ## Vision
 
 Enhance IE research reproducibility, transparency, and ultimately impact on sustainability, human well-being, etc.
