@@ -1,5 +1,7 @@
 # Wiki structure
 
+**This should be in the sub-folder `meta`**
+
 We should talk about structuring this wiki. What do you think about the following:
 
 index.md -- *add an index here*
