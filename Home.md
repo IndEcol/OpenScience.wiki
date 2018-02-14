@@ -1,6 +1,7 @@
 Open Science for Industrial Ecology
 
-[Nice image here]
+![logo template](https://avatars0.githubusercontent.com/u/13447554?s=200&v=4)
+
 
 On this page interested IE researchers document their findings and ideas regarding data transparency, procedural transparency, and open science for industrial ecology. Contributions are welcome!
 
