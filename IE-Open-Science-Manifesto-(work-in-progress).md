@@ -15,7 +15,7 @@ Enhance IE research reproducibility, transparency, and ultimately impact on sust
 
 ### Ontology 
 + Ontology vs relational DB - which one is best/feasible for IE data? To clarify differences, see [3]. Elaborate on reasoning for MySQL or triple store in relation to needs with respect to storing/exchanging IE data. 
-- Ontology development for IE. Start with system description --> end with something like HS codes? [4]
+- Ontology development for IE. Start with system description --> end with something like HS codes [4]? How light/heavy do we want to develop the ontology? Glossary or...? What is appropriate?
 - Attempts at structuring data and concepts... (add yours)
 [5] Unified Material Information System (UMIS) - material stocks and flows data; .
 
