@@ -34,6 +34,9 @@ Should there be a central/super 'IE community database'? Should there be separat
 ### Incentivising transparency in JIE publications
 For JIE to do?
 
+### Funding
+?
+
 ### References
 [1] dx.doi.org/10.1111/jiec.12738
 [2] https://github.com/iurisegtovich/AwesomeThermodynamics
