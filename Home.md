@@ -16,7 +16,6 @@ These pages deal with what the Industrial Ecology Open Science project is for, h
  * [Literature Review](/IndEcol/OpenScience/wiki/Literature-Review)
  * [Trends in Open Science](/IndEcol/OpenScience/wiki/Open-Science-Trends-and-Infrastructure)
 
-https://github.com/IndEcol/OpenScience/wiki
 
 ## Data and Metadata
 These pages deal with how data and metadata are stored and organized.
