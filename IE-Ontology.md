@@ -5,6 +5,24 @@ Inventory of ontologies:
 
 For a review of existing ontologies, see the 'literature review' page, section 'data ontology'.
 
+## Levels of ontologies
+
+There is a range of levels of detail that we might be interested in describing using ontologies:
+
+1. *Organisations* -- who publishes what kind of information? e.g. worldsteel publishes information about steel (!), at global scope, with national detail, annually.
+2. *Publications* -- what does a particular publication tell us about? e.g. the worldsteel Statistical Yearbook tells us about steel, at global scope, with national detail, **for 2010**.
+3. *Quantitative Data* -- specific quantitative data within a publication. e.g. one of the tables in the worldsteel Statistical Yearbook gives total steel production for the UK in 2010.
+4. *Qualitative Data* -- other types of information. e.g. the process "steelmaking" has an exchange of "iron ore". 
+
+### Existing ontologies and vocabularies for these purposes
+
+- [Dublin core](http://dublincore.org/documents/dcmi-terms/#section-2) defines lots of general-purpose terms for talking about publications
+- More specific ontologies/vocabularies are needed for talking about substances/materials/products
+  - Trade/industry codes
+  - New vocabularies needed?
+- [semantic catalogs for life cycle assessment data](https://www.sciencedirect.com/science/article/pii/S0959652616311210) -- is this too specific to LCA? What needs adapting to make it generally-IE?
+- [nanopublications](http://nanopub.org/wordpress/) is one way of relating facts to publications
+
 ## Notes and Experiences with Knowledge Modeling
 
  * The purpose of an ontology is to enable automatic formal reasoning by a machine, full stop. Humans don't read formal logic. The preeminent example of semantic web at work is the side-bar that comes up on the right side of a screen during a google search. That is 100% machine generated from knowledge models (see attached for an example)
