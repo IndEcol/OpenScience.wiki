@@ -18,7 +18,7 @@ Often times IE researchers require similar data. A central IE repository would f
 
 This topic is closely related to the [ontology](#ontology) group, as a harmonized database requires harmonized data structures.
 
-**Group members**: Stefan, Rupert, Niko
+**Group members**: Stefan, Rupert, Niko, Rick
 
 **Challenges/Working items**
 
@@ -28,7 +28,7 @@ This topic is closely related to the [ontology](#ontology) group, as a harmonize
 
 In order to harmonize IE research data, it is necessary to harmonize IE data structures. The main challenges come from the fact that IE uses different methods (MFA, LCA, etc.) and different kinds of data (monetary, material, impacts, etc.).
 
-**Group members**: Chris, Brandon
+**Group members**: Chris, Brandon, Rick
 
 **Challenges/Working items**
 
