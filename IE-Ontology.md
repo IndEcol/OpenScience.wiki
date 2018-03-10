@@ -7,12 +7,16 @@ For a review of existing ontologies, see the 'literature review' page, section '
 
 ## Levels of ontologies
 
-There is a range of levels of detail that we might be interested in describing using ontologies:
+There is a range of levels of detail or aspects that we might be interested in describing using ontologies:
 
 1. *Organisations* -- who publishes what kind of information? e.g. worldsteel publishes information about steel (!), at global scope, with national detail, annually.
 2. *Publications* -- what does a particular publication tell us about? e.g. the worldsteel Statistical Yearbook tells us about steel, at global scope, with national detail, **for 2010**.
 3. *Quantitative Data* -- specific quantitative data within a publication. e.g. one of the tables in the worldsteel Statistical Yearbook gives total steel production for the UK in 2010.
 4. *Qualitative Data* -- other types of information. e.g. the process "steelmaking" has an exchange of "iron ore". 
+5. *Models* -- model frameworks or instances to which data are linked, either as input or output
+6. *Projects or Case studies* -- Collections of model and data, from which raw or derived data result. 
+
+A possible distinction is a general ontology with branches for raw data, for reconciled data, for models, and for projects/case studies (proxy data recording!).
 
 ### Existing ontologies and vocabularies for these purposes
 
