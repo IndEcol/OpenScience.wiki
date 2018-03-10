@@ -37,6 +37,22 @@ In order to harmonize IE research data, it is necessary to harmonize IE data str
 - Attempts at structuring data and concepts... (add yours)
 [5] Unified Material Information System (UMIS) - material stocks and flows data; .
 
+### IE database
+
+Based on the IE ontology, the data from the IE data inventory can be parsed and formatted into a common database available for a wide array of search and download options. 
+The database can have the format of a multi-layer supply and use table, depicting the socioeconomic network with balances for the different chemical elements, energy, and money. The SUT can be hierarchical, meaning that it allows for simultaneous accounting of processes and sectors at different aggregation levels. The SUT contains appendices such as: environmental and social extensions, capacity data, lifetime data, material composition data, etc. From the general SUT the different method-specific databases can be derived. For example, non-allocated and allocated unit process dataset can be determined and linked via a system model/construct to form a process life cycle database. MFA process parameters can be determined, for example, by collecting all plastic-containing flows across processes and calculating yield coefficients from them.
+
+**Group members**: Tbd.
+
+**Challenges/Working items**
+
+- Allow for recording incomplete data
+- Distinguish between measured data, reconciled data, and proxy or representative data
+- Find ways to anonymize confidential data or data that would allow to infer the production recipe of invididual companies
+- Link database with other field
+- Link database with ontology and write reusable and replicable parsing routines.
+
+
 ### Badge candidate review
 
 Check Vienna CE paper as paper badge candidate. Other suggestions welcome and can always keep an eye out if reviewing any.
