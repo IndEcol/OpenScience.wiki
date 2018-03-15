@@ -1,3 +1,9 @@
+## General
+Journals, science organisations, and funders frequently issue editorials, opinion pieces, and other material highlighting opportunities and challenges related to open science. Here we try to keep track of them:
+
+* Nature, March 13 2018: [Everyone needs a data-management plan](https://www.nature.com/articles/d41586-018-03065-z)
+"The laudable move towards open science — under which data are shared — makes the need for good data management more pressing than ever: there’s no point in sharing data if they aren’t clean and annotated enough to be reused. If you haven’t got a plan for your data, you need one now."
+
 ## Data ontology
 
 ### Industrial ecology
