@@ -4,6 +4,8 @@ Inventory of ontologies:
 [http://info.slis.indiana.edu/~dingying/Teaching/S604/OntologyList.html](http://info.slis.indiana.edu/~dingying/Teaching/S604/OntologyList.html)
 
 For a review of existing ontologies, see the 'literature review' page, section 'data ontology'.
+For IE a first comprehensive ontology was published by Cyrill Francois:
+[cfrancois7/IEO-ontology](https://github.com/cfrancois7/IEO-ontology)
 
 ## Levels of ontologies
 
