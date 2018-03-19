@@ -28,19 +28,20 @@ This topic is closely related to the [ontology](#ontology) group, as a harmonize
 
 ### Ontology
 
-In order to harmonize IE research data, it is necessary to harmonize IE data structures. The main challenges come from the fact that IE uses different methods (MFA, LCA, etc.) and different kinds of data (monetary, material, impacts, etc.).
+In order to harmonize IE research data, it is necessary to harmonize IE data structures. The main challenges come from the fact that IE uses different methods (MFA, LCA, etc.) and different kinds of data (monetary, material, impacts, etc.). The data model (e.g. ontology) could also facilitate model / method integration, like coupling LCA and IO.
 
 **Group members**: Chris, Brandon, Rick
 
 **Challenges/Working items**
 
-- Ontology vs relational DB - which one is best/feasible for IE data? To clarify differences, see [3]. Elaborate on reasoning for MySQL or triple store in relation to needs with respect to storing/exchanging IE data. 
-- Ontology development for IE. Start with system description --> end with something like HS codes [4]? How light/heavy do we want to develop the ontology? Glossary or...? What is appropriate?
+- Ontology vs relational DB vs a combination of both - which one is best/feasible for IE data? To clarify differences, see [3] or [4]. Elaborate on reasoning for MySQL or triple store in relation to needs with respect to storing/exchanging IE data.
+- Look at major existing IE databases (such as ecoinvent, EXIOBASE, and others [inventoried](#IE-data-inventory/catalogue)) and their schemas as a starting point for the data model development
+- Ontology development for IE. Start with system description --> end with something like HS codes [5]? How light/heavy do we want to develop the ontology? Glossary or...? What is appropriate?
 - Attempts at structuring data and concepts... (add yours)
-[5] Unified Material Information System (UMIS) - material stocks and flows data; .
+[6] Unified Material Information System (UMIS) - material stocks and flows data; .
 
 ### IE Community database / IE data commons
-Should there be a central/super 'IE community database'? Should there be separate databases that are interoperable, supported by an IE ontology or relational database structure? What type of database should it be? Who should host it? How will it be funded and maintained?
+Should there be a central/super 'IE community database'? Should there be separate databases that are interoperable, supported by an IE ontology or relational database structure? What type of database should it be? Who should host it? How will it be funded and maintained? Should there be an information system instead or as a predecessor that, thanks to the [data harmonization](#ontology), allows to query and extract data from the distributed, autonomous databases [inventoried](#IE-data-inventory/catalogue))?
 
 Vision: Based on the IE ontology, the data from the IE data inventory can be parsed and formatted into a common database available for a wide array of search and download options. 
 The database can have the format of a multi-layer supply and use table, depicting the socioeconomic network with balances for the different chemical elements, energy, and money. The SUT can be hierarchical, meaning that it allows for simultaneous accounting of processes and sectors at different aggregation levels. The SUT contains appendices such as: environmental and social extensions, capacity data, lifetime data, material composition data, etc. From the general SUT the different method-specific databases can be derived. For example, non-allocated and allocated unit process dataset can be determined and linked via a system model/construct to form a process life cycle database. MFA process parameters can be determined, for example, by collecting all plastic-containing flows across processes and calculating yield coefficients from them.
@@ -51,7 +52,7 @@ The database can have the format of a multi-layer supply and use table, depictin
 
 - Allow for recording incomplete data
 - Distinguish between measured data, reconciled data, and proxy or representative data
-- Find ways to anonymize confidential data or data that would allow to infer the production recipe of invididual companies
+- Find ways to anonymize confidential data or data that would allow to infer the production recipe of individual companies
 - Link database with other field
 - Link database with ontology and write reusable and replicable parsing routines.
 
@@ -96,5 +97,6 @@ For JIE to do?
 [1] dx.doi.org/10.1111/jiec.12738
 [2] https://github.com/iurisegtovich/AwesomeThermodynamics
 [3] https://www.slideshare.net/UscholdM/ontologies-and-db-schema-whats-the-difference
-[4] https://unstats.un.org/unsd/tradekb/Knowledgebase/50039/UN-Comtrade-Reference-Tables
-[5] dx.doi.org/10.1111/jiec.12730
+[4] Ontologies versus relational databases: are they so different? A comparison. https://link.springer.com/article/10.1007/s10462-011-9251-9
+[5] https://unstats.un.org/unsd/tradekb/Knowledgebase/50039/UN-Comtrade-Reference-Tables
+[6] dx.doi.org/10.1111/jiec.12730
