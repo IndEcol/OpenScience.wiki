@@ -35,5 +35,10 @@ concrete opportunity is this "scenario" work for resource efficiency- soon we wi
 
 Create a Flyer at GRC: describe what exists in this initiative (data sources, wiki, online course), invite people to contribute
 
+BONSAI project: "Big Open Network for sustainabiliy assessment and information"-- not sure where it's going
+ - working on a master classification / hierarchy
+ 
+3DLCI: another project, "demand driven data", started by PRe
 
+IELab project: data contributors need to map their data to the IELab master classification system
 
