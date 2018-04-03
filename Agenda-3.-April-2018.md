@@ -15,7 +15,8 @@ Location: https://yale.zoom.us/j/774989640
 
 ## Notes
 
-very hard to know what's going on in this domain
+very hard to know what's going on in this domain if you're not involved
+
 webpage of "related initiatives"
 e.g. Bo Weidema project
 
