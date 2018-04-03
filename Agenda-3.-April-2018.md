@@ -30,8 +30,8 @@ Badges were a kind of a 'small project'
 
 Humble, dynamic, useful
 
-really looking into individual papers that list data
-concrete opportunity is this "scenario" work for resource efficiency- soon we will just be able to browse data sources; with a little extra effort we can add a lot of value to create this catalog.
+really looking into individual papers that list data;
+concrete opportunity is this "scenario" work for resource efficiency- soon we will just be able to browse datasources; with a little extra effort we can add a lot of value to create this catalog.
 
 Create a Flyer at GRC: describe what exists in this initiative (data sources, wiki, online course), invite people to contribute
 
