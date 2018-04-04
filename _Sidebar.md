@@ -11,7 +11,7 @@ WG Data modelling
 
 * [[MFA data template]]
 
-* [[RDF]]
+* [[RDF and triple store tools]]
 
 # Meetings
 [[2018-02-14]]
