@@ -19,7 +19,7 @@ WG Data modelling
 [[2018-04-03]]
 
 # Resources
-[[Open science infractructure]]
+[[Open science infrastructure]]
 
 # Other
 
