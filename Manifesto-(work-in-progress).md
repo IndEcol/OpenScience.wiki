@@ -6,10 +6,6 @@ This IE Open Science Manifesto has been written in an attempt to address these i
 
 This is a community effort. If you're interested in Open Science within IE, **join us**!
 
-## Vision
-
-Enhance IE research reproducibility, transparency, and ultimately impact on sustainability, human well-being, etc.
-
 ## Agenda
 
 The IE Open Science community identifies the following issues in publishing IE research. We propose open working groups on each of these topics
