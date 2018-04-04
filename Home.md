@@ -3,28 +3,14 @@ Open Science for Industrial Ecology
 ![logo template](https://avatars0.githubusercontent.com/u/13447554?s=200&v=4)
 
 
-On this page interested IE researchers document their findings and ideas regarding data transparency, procedural transparency, and open science for industrial ecology. Contributions are welcome!
+# Purpose
+The purpose of this page is to advance science in industrial ecology by promoting open science. First, industrial ecology researchers can find resources with regards to how to implement open science in their own research work. Second, a group of interested IE researchers documents their findings and ideas regarding open science for industrial ecology to provide further recommendations in the future.
 
-Feel free to join the [related mailing list](https://groups.google.com/d/forum/ie-open-science).
+# Vision
+Our vision is to enhance IE research transparency, reproducibility, and ultimately impact on human well-being and environmental sustainability.
 
-# Topics
+# Join us
+This is a community effort. If you're interested in open science within IE, join us! Contributions are welcome! Specific working groups are described in our [manifesto](/IndEcol/OpenScience/wiki/Manifesto-(work-in-progress)). You can follow our recent activities in the minutes of our meetings. Our [discussions](/IndEcol/OpenScience/issues) take place through GitHub issues. Feel free to also join the related [mailing list](https://groups.google.com/d/forum/ie-open-science).
 
-## Objectives and Mission
-These pages deal with what the Industrial Ecology Open Science project is for, how it came about, and what it hopes to accomplish.
- * [Data Transparency Task Force Mandate](/IndEcol/OpenScience/wiki/ISIE-Data-Transparency-Task-Force-(DTTF)-Mandate)
- * [Open Science Manifesto](/IndEcol/OpenScience/wiki/IE-Open-Science-Manifesto-(work-in-progress))
- * [Literature Review](/IndEcol/OpenScience/wiki/Literature-Review)
- * [Trends in Open Science](/IndEcol/OpenScience/wiki/Open-Science-Trends-and-Infrastructure)
-
-
-## Data and Metadata
-These pages deal with how data and metadata are stored and organized.
- * [Giant List of Data Sources](/IndEcol/OpenScience/wiki/Giant-list-of-data-sources-for-common-IE-database)
- * [Ontologies for IE](/IndEcol/OpenScience/wiki/IE-Ontology)
-   * [RDF and Triple Store](/IndEcol/OpenScience/wiki/RDF-and-triple-store-tools-and-experience)
-
-## Activities
-
-### Meeting Minutes
-
- * [Meeting 2018-02-14](DTTF-meeting-minutes,-2018-)
+# Recent achievements
+In early 2018, we [published](https://onlinelibrary.wiley.com/doi/full/10.1111/jiec.12738) a proposal of guidelines and incentives for sharing data. It includes minimum requirements for data sharing when publishing a scientific article, and the Journal of Industrial Ecology agreed to implement these suggestions. Furthermore, it entails a data openness badge system to reward authors who supply well-documented data. Our proposal will continue to be open for debate and revision.
