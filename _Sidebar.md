@@ -1,0 +1,26 @@
+# Working groups
+[[Manifesto (work in progress)]]
+
+[[Data Transparency Task Force (DTTF)]]
+
+WG Data modelling
+
+* [[Ontology]]
+
+* [[Literature review]]
+
+* [[MFA data template]]
+
+* [[RDF]]
+
+# Meetings
+[[2018-02-14]]
+
+[[2018-04-03]]
+
+# Resources
+[[Open science infractructure]]
+
+# Other
+
+[[Wiki structure]]
