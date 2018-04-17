@@ -18,6 +18,8 @@ WG Data modelling
 
 [2018-04-03](/IndEcol/OpenScience/wiki/Meeting-on-April-3,-2018)
 
+[2018-04-17](/IndEcol/OpenScience/wiki/Meeting-on-April-17,-2018)
+
 # Resources
 [[Open science infrastructure]]
 
