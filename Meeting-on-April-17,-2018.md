@@ -89,4 +89,10 @@ Regarding aspects- we need to identify what aspects are "required" for different
    - Material Transformation http://www.semantic-web-journal.net/system/files/swj1120.pdf
 
  - RM: System description is the most important aspect of a datapoint. What is the point of a data point if it is not contextualized?
- - 
+
+# Work going forward
+
+All of this is in the context of material flows:
+
+ 1. Different mandatory and optional aspects of different data types
+ 2. "Data integration": putting the disconnected data from different sources and data into one system
