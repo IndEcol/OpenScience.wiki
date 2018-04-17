@@ -95,4 +95,6 @@ Regarding aspects- we need to identify what aspects are "required" for different
 All of this is in the context of material flows:
 
  1. Different mandatory and optional aspects of different data types
- 2. "Data integration": putting the disconnected data from different sources and data into one system
+ 2. "Data integration": putting the disconnected data from different sources and data into one system; figuring out how they fit together and the relationships between them.
+
+
