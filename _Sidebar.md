@@ -23,6 +23,8 @@ WG Data modelling
 # Resources
 [[Open science infrastructure]]
 
+[[Guidelines for sharing Jupyter notebooks]]
+
 # Other
 
 [[Wiki structure]]
