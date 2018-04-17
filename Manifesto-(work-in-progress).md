@@ -28,7 +28,7 @@ This topic is closely related to the [ontology](#ontology) group, as a harmonize
 
 In order to harmonize IE research data, it is necessary to harmonize IE data structures. The main challenges come from the fact that IE uses different methods (MFA, LCA, etc.) and different kinds of data (monetary, material, impacts, etc.). The data model (e.g. ontology) could also facilitate model / method integration, like coupling LCA and IO.
 
-[[More details on the IE Ontology page|IE Ontology]]
+[[More details on the IE Ontology page|Ontology]]
 
 **Group members**: Chris, Brandon, Rick
 
