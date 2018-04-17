@@ -25,6 +25,8 @@ Authors submitting python code - Reid wants advice on what to offer / require.
  - RLi: please write that down
  - RLu: will make a wiki page
 
+> [[Guidelines for sharing Jupyter notebooks]]
+
 To be specific, the files are `ipynb` - we will probably want to have 'required' and 'optional' aspects of the guidelines.  
 
  - RLi: norm is that the reader should know what the supplementary files are and what info they contain.  e.g. spreadsheet, the first tab is documentation. what's equivalent for jupyter?
