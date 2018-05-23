@@ -3,7 +3,7 @@ But there's a lot further to go to reach the end goal
 
 Describe the overall vision for what we mean by open science in industrial ecology
 
-Research in IE should be 
+Research in IE should be [explain somewhere how it helps the community]
 - transparent
 - reusable (-> standards for data formats)
 - treating everyone fairly: no bias, same opportunities
@@ -13,36 +13,27 @@ We think the best way to achieve transparency is:
 - procedural transparency -> open source code
 - reproducible
 
-We think the best way to achieve reusable research is:
+We think the best way to achieve reusable research/knowledge is:
 - use common data formats that simplify complete understanding of the research
-- by simplifying relevant industrial ecology data discoverable through use of community database(s), discover, store, analyse, and share
+- by simplifying relevant industrial ecology data discoverable through use of community database(s), discover, store, analyse, and share 
 
 We think the best way to achieve inclusivity/fairness is:
+- open access data, articles, code for everyone to -- to help people do state-of-the-art research
+- to move towards an open peer review process to eliminate bias in publication
+- to make sure that everyone (irrespective of background) feels welcome and reducing barriers to participation/contribution
+- *community-aspect*
 
+# TODO
+- *outreach* - responsibility to lead/inform on sustainability science issues if we find something shocking that the rest of the world needs to know about
+- community aspect serving IE
 
-2. open access
-3. reproducibility
-4. open & inclusive community practices - 'the ideal way to organise an MFA dataset looks like this'
-5. 
-
-
-5. education
-
-2. research should be completely reproducible and transparent
-3. totally inclusive 
-4. there should be educational resources openly/freely available so that people can learn how to be reproducible and transparent
-
-List products
+Working groups could produce the following products
+- open educational material
+- recommendations to JIE for recognising open code / procedural transparency
+- data formats
+- data catalogues
+- best practice examples: of code, or methods, of the application of IE
+- tools
+- proposals for open peer review
 - generic ontology that applies to everyone and that everyone agrees on
-
-
-How to 
-
-
-
-
-Guidance for data management plans for industrial ecology
-
-
-
-Open science in industrial ecology is the end goal
+- teach people about git
