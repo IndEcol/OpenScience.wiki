@@ -1,3 +1,9 @@
+Niko Heeren
+Rick Lupton
+Rupert Myers
+Stefan Pauliuk
+
+
 Touch on DTTF and its success by JIE implementing it as a set of badges
 But there's a lot further to go to reach the end goal
 
