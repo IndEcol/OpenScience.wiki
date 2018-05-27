@@ -1,8 +1,10 @@
-Niko Heeren
-Rick Lupton
-Rupert Myers
-Stefan Pauliuk
+This document will be updated soon. **Please use the working document here** as it allows commenting and collaborative editing: 
+https://docs.google.com/document/d/1sOLHOxN3QqrA4rkI-iLiHFA3cX9M3cCev6Pb3hYU9f4/edit?usp=sharing
 
+----
+
+
+Draft by Niko Heeren, Rick Lupton, Rupert Myers, Stefan Pauliuk
 
 Touch on DTTF and its success by JIE implementing it as a set of badges
 But there's a lot further to go to reach the end goal
