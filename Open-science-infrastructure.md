@@ -4,6 +4,8 @@
 
 2. [figshare](https://figshare.com/)
 
+3. [CKAN](https://en.wikipedia.org/wiki/CKAN) is a web-based open source management system for the storage and distribution of open data.
+
 ## Environments for Collaborative Research
 
 1. [European Open Science Cloud EOSC](https://eoscpilot.eu/) 
