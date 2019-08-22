@@ -29,6 +29,7 @@ More tips for using np.einsum can be found here:
 https://stackoverflow.com/questions/26089893/understanding-numpys-einsum
 
 A set of MFA-related examples can be found here: https://github.com/IndEcol/ODYM 
+
 An IO-related examples can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
 
 ### np.reshape - convert 2D tables (matrices) with hierarchical multi-indizes to n-D arrays and vice versa. Black magic!
@@ -39,7 +40,8 @@ It was labelled "black magic" because the reshape function works across a number
 ### Combining np.einsum and np.reshape:
 Both functions can be combined, for example, when aggregating MRIO tables:
 
-a) Reshape MRIO table from 2D with multi-level row and column indices to 4D array with separate (region x industry) x (region x industry) indices. \n
+a) Reshape MRIO table from 2D with multi-level row and column indices to 4D array with separate (region x industry) x (region x industry) indices. 
+
 b) Aggregate regions and industries by multiplying each dimension with is respective aggregation matrix.
 
 c) Reshape back from 4D to 2D, now with reduced size, and carry on with matrix inversion for the Leontief model.
