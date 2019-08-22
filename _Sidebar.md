@@ -25,6 +25,8 @@ WG Data modelling
 
 [[Guidelines for sharing Jupyter notebooks]]
 
+[[Python hacks for industrial ecology]]
+
 # Other
 
 [[Wiki structure]]
