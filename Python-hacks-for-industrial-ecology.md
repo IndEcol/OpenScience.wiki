@@ -30,7 +30,7 @@ https://stackoverflow.com/questions/26089893/understanding-numpys-einsum
 
 A set of MFA-related examples can be found here: https://github.com/IndEcol/ODYM 
 
-An IO-related examples can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
+An IO-related example can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
 
 ### np.reshape - convert 2D tables (matrices) with hierarchical multi-indizes to n-D arrays and vice versa. Black magic!
 Tbd.
@@ -46,4 +46,4 @@ b) Aggregate regions and industries by multiplying each dimension with is respec
 
 c) Reshape back from 4D to 2D, now with reduced size, and carry on with matrix inversion for the Leontief model.
 
-An IO-related examples can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
+An IO-related example can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
