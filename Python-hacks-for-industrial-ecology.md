@@ -23,7 +23,7 @@ Note how the summation string was changed. You want the result to have the shape
 
 `E_a = np.einsum('trcs,tr,cs->rtc',S,K,e)`
 
-Etc. etc. It was labelled "white magic" because it automagically performs a number of intricate steps, including roll dim, shift dim, transpose, and it is quite easy to use as a mis-specification of the summation string will quickly result in an error.
+Etc. etc. np.einsum is "white magic" because it automagically performs a number of intricate steps, including roll dim, shift dim, transpose, and it is quite easy to use as a mis-specification of the summation string will quickly result in an error.
 
 More tips for using np.einsum can be found here:
 https://stackoverflow.com/questions/26089893/understanding-numpys-einsum
@@ -33,16 +33,29 @@ A set of MFA-related examples can be found here: https://github.com/IndEcol/ODYM
 An IO-related example can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
 
 ### np.reshape - convert 2D tables (matrices) with hierarchical multi-indizes to n-D arrays and vice versa. Black magic!
-Tbd.
+Let's say you have an MRIO matrix Z_2D of inter-industry flows (Z-matrix) in the typical setting: rows and columns both have an hierarchical index with the regions as the outer and the industries as the inner index. With Nr = 30 regions and Ni = 100 sectors in each, the shape of the matrix is 30x100 X 30x100, which is 3000 X 3000. Now, we want to aggregate this matrix from 30 to 12 regions and from 100 to 85 products. The easiest way to do that is to multiply each dimension with an aggregation matrix (projection matrix in mathematical terms), but how to do that if the dimension is part of the hierarchical or multi-index? The answer is: reshape first!
+In our example, we have:
 
-It was labelled "black magic" because the reshape function works across a number of different dimensions and as long as the products of the old dimension size fits the new dimension size, it will not complain. The user carries great responsibility for applying this function correctly! It is very easy to get a multi-index hierarchy wrong and receive nonsense results without a complaint or noticing it right away. Programming of test cases is recommended.
+`Z_4D = np.reshape(Z_2D,(Nr,Ni,Nr,Ni))`
+
+This function call works because Nr x Ni equals the number of rows and columns of the matrix, and it is programmed to reshape so that the multi-index order equals the sequence of the dimension sizes (here: Nr and Ni)).
+
+np.reshape is "black magic" because the reshape function works across a number of different dimensions and as long as the products of the old dimension size fits the new dimension size, it will not complain. The user carries great responsibility for applying this function correctly! It is very easy to get a multi-index hierarchy wrong and receive nonsense results without a complaint or noticing it right away. Programming of test cases is recommended.
+
+The array Z_4D can now be aggregated for the regional and industry dimension, yielding Z_4D_agg with shape (12,85,12,85).
+We can now reshape it back to matrix form with hierarchical index to build and A-matrix of technical coefficients.
+The command for that is:
+
+`Z_2D_agg = np.reshape(Z_4D_agg,(12*85,12*85))`
+
+An IO-related example and more explanatoins can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
 
 ### Combining np.einsum and np.reshape:
 Both functions can be combined, for example, when aggregating MRIO tables:
 
 a) Reshape MRIO table from 2D with multi-level row and column indices to 4D array with separate (region x industry) x (region x industry) indices. 
 
-b) Aggregate regions and industries by multiplying each dimension with is respective aggregation matrix.
+b) Aggregate regions and industries by multiplying each dimension with is respective aggregation matrix, using np.einsum.
 
 c) Reshape back from 4D to 2D, now with reduced size, and carry on with matrix inversion for the Leontief model.
 
