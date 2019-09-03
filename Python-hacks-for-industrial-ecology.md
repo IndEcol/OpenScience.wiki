@@ -71,12 +71,16 @@ Supposed you want to export a 7987x7987 EXIOBASE Z matrix with 49 regions x 163 
 `# Given: EXIOBASE_Z as Z matrix as np.array, RegionList as list of 49 region labels, and SectorList as list of 163 sector labels.`
 
 `# Create multiindex for rows:`
+
 `RowIndex = pd.MultiIndex.from_product([RegionList,SectorList], names=('region_production',  'product'))`
+
 `ColIndex = pd.MultiIndex.from_product([RegionList,SectorList], names=('region_consumption', 'sector'))`
 
 `# Create dataframe:`
+
 `EXIOBASE_Z_DF = pd.DataFrame(EXIOBASE_Z, index=RowIndex, columns=ColIndex) # in MEUR`
 
 `# Store dateframe in csv format`
+
 `EXIOBASE_Z_DF.to_csv('C:\\Users\\MyPath\\...\\EXIOBASE_Z.csv', sep=',')`
 
