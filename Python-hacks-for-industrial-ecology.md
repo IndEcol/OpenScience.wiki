@@ -84,3 +84,4 @@ Supposed you want to export a 7987x7987 EXIOBASE Z matrix with 49 regions x 163 
 
 `EXIOBASE_Z_DF.to_csv('C:\\Users\\MyPath\\...\\EXIOBASE_Z.csv', sep=',')`
 
+The multi-index creation method can be used for other purposes as well.
