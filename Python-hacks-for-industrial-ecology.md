@@ -60,3 +60,23 @@ b) Aggregate regions and industries by multiplying each dimension with is respec
 c) Reshape back from 4D to 2D, now with reduced size, and carry on with matrix inversion for the Leontief model.
 
 An IO-related example can be found here: http://www.teaching.industrialecology.uni-freiburg.de/Content/IEooc_Application3_Software1.ipynb
+
+## Handling large multi-dimensional datasets with pandas dataframes:
+Python pandas dataframe manipulation can be a hassle to learn, and whether it is preferable over numpy for performing calculations is debatable. 
+But pandas does have several unique features, some of which come in very handy when you need to organise data. 
+
+### Using pandas to generate hierarchical indices
+Supposed you want to export a 7987x7987 EXIOBASE Z matrix with 49 regions x 163 products row and column index to a csv file. Instead of double-for-looping to generate the index labels, try out the following:
+
+`# Given: EXIOBASE_Z as Z matrix as np.array, RegionList as list of 49 region labels, and SectorList as list of 163 sector labels.`
+
+`# Create multiindex for rows:`
+`RowIndex = pd.MultiIndex.from_product([RegionList,SectorList], names=('region_production',  'product'))`
+`ColIndex = pd.MultiIndex.from_product([RegionList,SectorList], names=('region_consumption', 'sector'))`
+
+`# Create dataframe:`
+`EXIOBASE_Z_DF = pd.DataFrame(EXIOBASE_Z, index=RowIndex, columns=ColIndex) # in MEUR`
+
+`# Store dateframe in csv format`
+`EXIOBASE_Z_DF.to_csv('C:\\Users\\MyPath\\...\\EXIOBASE_Z.csv', sep=',')`
+
